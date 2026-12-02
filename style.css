@@ -1,0 +1,42 @@
+body {
+  background-color: #f4f6f9;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+h1 {
+  color: #1f3a5f;
+  font-weight: 700;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#errorBox {
+  font-weight: 600;
+}
+
+#studentsBox ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#studentsBox li {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+#studentsBox li:last-child {
+  border-bottom: none;
+}
+
+.report-item {
+  background: #fff8e1;
+  border-right: 4px solid #ffb300;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
